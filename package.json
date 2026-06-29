@@ -11,7 +11,7 @@
     "react-dom": "^16.13.1",
     "react-globe.gl": "^2.8.2",
     "react-router-dom": "^5.2.0",
-    "react-scripts": "3.4.1",
+    "react-scripts": "5.0.1",
     "three": "^0.116.1"
   },
   "scripts": {
